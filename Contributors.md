@@ -17,7 +17,7 @@
 
 ## [Overview][Top]
 
-This page serves to recognize those who have contributed to this project. To add, remove or update contributor information, contact me on [Discord](https://discord.gg/DDVqkd6 "Join the Discord").
+This page serves to recognize those who have contributed to this project. To add, remove or update contributor information, contact me on [Discord](https://discord.gg/7MTWRgDzz8 "Join the Discord").
 
 ## [Translators][Top]
 
