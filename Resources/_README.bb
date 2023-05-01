@@ -39,11 +39,11 @@ Install the package through your preferred add-on manager or extract the archive
 
 [size="4"][color="Orange"]Feedback[/color][/size]
 
-For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/Masque_Gears/issues"]issue tracker[/url] on GitHub. Direct any questions or comments to [url="https://discord.gg/7MTWRgDzz8"]Discord[/url].
+For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/Masque_Gears/issues"]issue tracker[/url]. Direct any questions or comments to [url="https://discord.gg/7MTWRgDzz8"]Discord[/url].
 
 [size="4"][color="Orange"]Localization[/color][/size]
 
-To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque-gears/localization"]localization system[/url] on CurseForge. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque_Gears/issues"]issue tracker[/url] on GitHub.
+To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque-gears/localization"]localization system[/url]. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque_Gears/issues"]issue tracker[/url].
 
 [size="4"][color="Orange"]Links[/color][/size]
 
