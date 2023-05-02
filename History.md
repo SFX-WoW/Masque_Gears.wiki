@@ -2,6 +2,9 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.1.0](#1010)
+- [10.0.7](#1007)
+- [10.0.5](#1005)
 - [10.0.2](#1002)
 - [10.0.1](#1001)
 - [10.0.0](#1000)
@@ -47,6 +50,24 @@
 - [3.0.2](#302)
 
 </p></details>
+
+## [10.1.0][Top]
+
+- Added an `IconTexture` for the **AddOns** menu. (#35)
+- Updated the `API_VERSION` to `100100`.
+- Updated the folder structure.
+- Updated the `Interface` version for **Retail** to `100100`. (#34)
+- Updated the `X-Discord` ToC entry.
+
+## [10.0.7][Top]
+
+- Updated the `Interface` version for **Retail** to `100007`. (#33)
+
+## [10.0.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100005`. (#31)
+- Updated the `Interface` version for **Wrath Classic** to `30401`. (#30)
+- Updated the skins for **Masque** 10.0.5. (#32)
 
 ## [10.0.2][Top]
 
